@@ -1,5 +1,10 @@
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Archivo+Black&size=95&duration=1800&pause=2000&color=FFDF00&center=true&vCenter=true&repeat=false&width=900&height=140&lines=SONORA" width="90%" alt="SONORA"/>
+
+</div>
+<div align="center">
+
 <a href="https://sonora-two-psi.vercel.app/">
 <img src="./sonora-beat.gif" width="100%" alt="SONORA — Good Music. Loud Feelings."/>
 </a>
