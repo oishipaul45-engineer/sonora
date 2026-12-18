@@ -1,24 +1,15 @@
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Archivo+Black&size=95&duration=1800&pause=2000&color=FFDF00&center=true&vCenter=true&repeat=false&width=900&height=140&lines=SONORA" width="90%" alt="SONORA"/>
-
-</div>
-<div align="center">
-
+<img src="https://readme-typing-svg.demolab.com?font=Archivo+Black&size=95&duration=1800&pause=2000&color=FFDF00&center=true&vCenter=true&repeat=false&width=900&height=100&lines=SONORA" width="90%" alt="SONORA"/>
+<br>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=25&duration=2500&pause=1200&color=7894FF&center=true&vCenter=true&width=750&height=40&lines=Your+sound.+Your+rules.;Some+feelings+need+headphones.;Currently+romanticising+life.;One+more+song+won't+hurt.;Until+it's+3+AM." width="80%"/>
+<br>
 <a href="https://sonora-two-psi.vercel.app/">
-<img src="./sonora-beat.gif" width="100%" alt="SONORA — Good Music. Loud Feelings."/>
+<img src="https://img.shields.io/badge/▶_LAUNCH_SONORA-DFFF43?style=for-the-badge"/>
+</a>
+<a href="https://github.com/oishipaul45-engineer">
+<img src="https://img.shields.io/badge/BUILT_BY-OISHI_PAUL-2745E7?style=for-the-badge&labelColor=171A19"/>
 </a>
 
-<br><br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=25&duration=2500&pause=1200&color=7894FF&center=true&vCenter=true&width=750&lines=Your+sound.+Your+rules.;Some+feelings+need+headphones.;Currently+romanticising+life.;One+more+song+won't+hurt.;Until+it's+3+AM." />
-
-<br>
-
-[![Launch](https://img.shields.io/badge/▶_LAUNCH_SONORA-DFFF43?style=for-the-badge&logoColor=black)](https://sonora-two-psi.vercel.app/)
-[![Developer](https://img.shields.io/badge/BUILT_BY-OISHI_PAUL-2745E7?style=for-the-badge&labelColor=171A19)](https://github.com/oishipaul45-engineer)
-
-<br>
 
 **One song for the walk home. Three more because you took the long way.**
 
