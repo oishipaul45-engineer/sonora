@@ -1,128 +1,275 @@
 <div align="center">
 
-# SONORA
-
-**ISSUE 001　✦　GOOD MUSIC. LOUD FEELINGS.**
-
 <a href="https://sonora-two-psi.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=23&duration=2300&pause=1600&color=E4FF39&background=2845E8&center=true&vCenter=true&width=850&height=64&lines=01+%2F+LATE+NIGHT+%2B+AMBIENT;02+%2F+SOFT+FOCUS+%2B+ACOUSTIC;03+%2F+HIGH+ENERGY+%2B+ELECTRONIC;04+%2F+DREAM+STATE+%2B+CHILL" width="100%" alt="Four moods in rotation" />
+<img src="./sonora-beat.gif" width="100%" alt="SONORA — Good Music. Loud Feelings."/>
 </a>
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=25&duration=2500&pause=1200&color=7894FF&center=true&vCenter=true&width=750&lines=Your+sound.+Your+rules.;Some+feelings+need+headphones.;Currently+romanticising+life.;One+more+song+won't+hurt.;Until+it's+3+AM." />
 
 <br>
 
-**[▶ Open SONORA](https://sonora-two-psi.vercel.app/)**　 ·　 [Side A](#side-a)　 ·　 [Side B](#side-b)　 ·　 [Run locally](#run-locally)
+[![Launch](https://img.shields.io/badge/▶_LAUNCH_SONORA-DFFF43?style=for-the-badge&logoColor=black)](https://sonora-two-psi.vercel.app/)
+[![Developer](https://img.shields.io/badge/BUILT_BY-OISHI_PAUL-2745E7?style=for-the-badge&labelColor=171A19)](https://github.com/oishipaul45-engineer)
 
-<a href="https://sonora-two-psi.vercel.app/">
-  <img src="./Screenshot%202026-11-17%20042114.png" width="100%" alt="SONORA Discover screen" />
-</a>
+<br>
 
-*For the song you found by accident and spent the next week playing on repeat.*
+**One song for the walk home. Three more because you took the long way.**
 
-SONORA is a web music player that lets you mix Jamendo tracks and YouTube videos in one playlist.
+An interactive music streaming experience combining independent music,
+video discovery and personal playlists in one space.
 
 </div>
 
 ---
 
-## Side A
+<div align="center">
 
-### Make a three-song mixtape
+## 🎛️ YOU GET THE AUX.
 
-**01　The opener**
+*What's your frequency today?*
 
-Start with **Your Daily Rotation**. Pick a track from Jamendo and tap the heart to save it. Add it to **Up Next**.
+**Click a mood to unlock a little surprise.**
 
-**02　The switch**
-
-Pick a mood. Each tile runs a YouTube search. Queue a track that changes the pace.
-
-| ☾ Late Night | ✳ Soft Focus | ⚡ High Energy | ✦ Dream State |
-| :---: | :---: | :---: | :---: |
-| Ambient | Acoustic | Electronic | Chill |
-
-**03　The closer**
-
-Search for an artist you already love. Queue a song and use the arrows in **Up Next** to put the tracks in order.
-
-To keep the mix, create a playlist in **Your Library** and add each track from its card.
-
----
-
-### Contact sheet
-
-| 01　Daily rotation | 02　Search |
-| :---: | :---: |
-| ![Daily rotation](./Screenshot%202026-11-17%20042129.png) | ![Search](./Screenshot%202026-11-17%20042152.png) |
-| **03　Liked songs** | **04　Backstage pass** |
-| ![Liked Songs](./Screenshot%202026-11-17%20042235.png) | ![Authentication](./Screenshot%202026-11-17%20042058.png) |
-
----
-
-## Side B
-
-### Two sources, one queue
-
-SONORA gives Jamendo tracks and YouTube videos a shared [track format](./src/App.tsx).
-
-A playlist can hold both. When you press play, the track's source determines which player takes over.
-
-```mermaid
-flowchart TD
-    A[Daily rotation] --> B[Jamendo]
-    C[Search and moods] --> D[YouTube Data API]
-    B --> E[Shared track list]
-    D --> E
-    E --> F[Up Next]
-    F --> G{Source}
-    G -->|Jamendo| H[Browser audio]
-    G -->|YouTube| I[Embedded video]
-```
+</div>
 
 <details>
-<summary><strong>✦ Liner notes · How recommendations and storage work</strong></summary>
+<summary>🟣　LATE NIGHT　 ·　 2:17 AM and the city is still awake.</summary>
 
-- **Search** waits 400 ms after you type at least two characters, then requests up to six suggestions.
+<br>
 
-- **For your ears** uses an artist from your likes or listening history to find more music. It filters out tracks you've already liked or played.
+### 🌙 Last Metro Home
 
-- **Your library** saves likes, playlists, track details, listening history and recent searches in this browser. The queue lasts for the current session.
+For conversations you replay in your head
+and messages you never send.
 
-- **Sign-in** uses Clerk. The Express backend checks PostgreSQL connectivity and exposes a protected identity route. Library sync across devices is still on the wishlist.
+**Your three-track recipe**
+
+`Kolkata rain ambience`
+
+`Bengali indie acoustic`
+
+`Dream pop night drive`
+
+Start with the sound of the street.
+Let the first voice come in on the second track.
+
+[🎧 Open SONORA](https://sonora-two-psi.vercel.app/)
+
+</details>
+
+<details>
+<summary>🟠　SOFT FOCUS　 ·　 One more page before a break.</summary>
+
+<br>
+
+### ☕ The Library Has a Bassline
+
+For unfinished assignments, cold coffee
+and a suspicious number of browser tabs.
+
+**Your three-track recipe**
+
+`Soft jazz guitar`
+
+`Lo-fi tabla beats`
+
+`Minimal piano`
+
+Save the quietest track for the hardest page.
+
+[🎧 Open SONORA](https://sonora-two-psi.vercel.app/)
+
+</details>
+
+<details>
+<summary>🟢　HIGH ENERGY　 ·　 Someone moved the deadline.</summary>
+
+<br>
+
+### ⚡ Final_Final_v7
+
+For hackathon nights, unexpected motivation
+and commits made five minutes before submission.
+
+**Your three-track recipe**
+
+`Disco funk bass`
+
+`Indian electronic dance`
+
+`Drum and bass`
+
+Every track has to be faster than the last.
+
+[🎧 Open SONORA](https://sonora-two-psi.vercel.app/)
+
+</details>
+
+<details>
+<summary>🔵　DREAM STATE　 ·　 Window seat, no plans.</summary>
+
+<br>
+
+### 🚂 Somewhere After Howrah
+
+For imaginary music videos
+and watching the city disappear through a window.
+
+**Your three-track recipe**
+
+`Ambient train sounds`
+
+`Shoegaze instrumental`
+
+`Chill synthwave`
+
+Choose a closer that sounds like the opening scene of a film.
+
+[🎧 Open SONORA](https://sonora-two-psi.vercel.app/)
 
 </details>
 
 ---
 
-### Studio credits
-
 <div align="center">
 
-![React](https://img.shields.io/badge/React-2845E8?style=for-the-badge&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-161719?style=for-the-badge&logo=typescript&logoColor=E4FF39)
-![Vite](https://img.shields.io/badge/Vite-E4FF39?style=for-the-badge&logo=vite&logoColor=161719)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2845E8?style=for-the-badge&logo=postgresql&logoColor=white)
-
-![Express](https://img.shields.io/badge/Express-161719?style=for-the-badge&logo=express&logoColor=white)
-![Clerk](https://img.shields.io/badge/Clerk-2845E8?style=for-the-badge&logo=clerk&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-E4FF39?style=for-the-badge&logo=framer&logoColor=black)
-![YouTube](https://img.shields.io/badge/YouTube-161719?style=for-the-badge&logo=youtube&logoColor=red)
+## ✦ THE SONORA EXPERIENCE
 
 </div>
 
-| Part | Built with |
-| --- | --- |
-| [Interface](./src/App.tsx) | React · TypeScript · Vite · Framer Motion · Lucide |
-| [Daily rotation](./src/jamendo.ts) | Jamendo API · HTML audio |
-| [Search and video](./src/youtube.ts) | YouTube Data API v3 · YouTube embeds |
-| [Accounts and API](./backend/src/index.ts) | Clerk · Express · PostgreSQL |
+| | Feature | Experience |
+|:---:|:---|:---|
+| 🪩 | **Discover** | Explore independent tracks from Jamendo. |
+| 🔎 | **Search** | Find artists, songs and music videos with live suggestions. |
+| 💚 | **Liked Songs** | Keep your favourite discoveries close. |
+| 🎛️ | **Up Next** | Rearrange your personal listening queue. |
+| 📻 | **For Your Ears** | Discover music inspired by your listening activity. |
+| 💿 | **Playlists** | Build collections across different music sources. |
+| 🕰️ | **Recently Played** | Rediscover the song you forgot to save. |
+| 🖥️ | **Full Player** | Expand your listening experience. |
+| 🔐 | **Authentication** | Sign in with Clerk. |
 
 ---
 
-## Run locally
+<div align="center">
 
-Use Node.js 22.12+ and npm. The browser player runs independently of the Express server.
+## 🎨 THE DNA OF SONORA
 
-### 01 — Clone the repository
+*Loud colours. Heavy typography. A little chaos.*
+
+![Electric Blue](https://img.shields.io/badge/ELECTRIC_BLUE-2745E7?style=for-the-badge)
+![Acid Lime](https://img.shields.io/badge/ACID_LIME-DFFF43?style=for-the-badge)
+![Coral](https://img.shields.io/badge/CORAL-FF674A?style=for-the-badge)
+![Ink](https://img.shields.io/badge/INK-171A19?style=for-the-badge)
+![Paper](https://img.shields.io/badge/PAPER-F4F0E4?style=for-the-badge)
+
+</div>
+
+SONORA takes inspiration from experimental typography,
+retro music posters and neo-brutalist web design.
+
+Its visual identity brings together bold outlines,
+oversized lettering, vinyl-inspired artwork,
+playful motion and high-contrast colours.
+
+---
+
+<div align="center">
+
+## 🧠 WHAT HAPPENS WHEN YOU PRESS PLAY?
+
+</div>
+
+```mermaid
+flowchart TD
+    A[🎧 Listener] --> B[SONORA]
+    B --> C[Discover]
+    B --> D[Search]
+    B --> E[Personal Library]
+    C --> F[Jamendo API]
+    D --> G[YouTube API]
+    F --> H[Track Collection]
+    G --> H
+    E --> H
+    H --> I[Playback Queue]
+    I --> J[Audio Player]
+    I --> K[Video Player]
+
+    style A fill:#DFFF43,color:#171A19,stroke:#171A19
+    style B fill:#2745E7,color:#FFFFFF,stroke:#171A19
+    style H fill:#FF674A,color:#171A19,stroke:#171A19
+    style I fill:#DFFF43,color:#171A19,stroke:#171A19
+    style J fill:#2745E7,color:#FFFFFF
+    style K fill:#2745E7,color:#FFFFFF
+```
+
+<details>
+<summary><strong>🔬　Unlock the engineering behind SONORA</strong></summary>
+
+<br>
+
+### Search intelligence
+
+SONORA waits 400 milliseconds after typing pauses
+before requesting search suggestions.
+
+### Music discovery
+
+Jamendo powers the independent music collection.
+YouTube provides music search and embedded video playback.
+
+### Personalisation
+
+Artist information from liked songs and listening history
+helps generate recommendations.
+
+Already liked or played tracks are filtered from suggestions.
+
+### Storage
+
+Playlists, likes, track details and listening history
+are stored locally in the browser.
+
+The Express backend currently supports database connectivity
+and authenticated identity checks.
+
+</details>
+
+---
+
+<div align="center">
+
+## ⚙️ BUILT WITH
+
+<img src="https://skillicons.dev/icons?i=react,ts,vite,nodejs,express,postgres,git,github,vercel&perline=9" />
+
+<br><br>
+
+![Clerk](https://img.shields.io/badge/Clerk-2745E7?style=for-the-badge&logo=clerk&logoColor=white)
+![Framer](https://img.shields.io/badge/Framer_Motion-DFFF43?style=for-the-badge&logo=framer&logoColor=black)
+![YouTube](https://img.shields.io/badge/YouTube_API-171A19?style=for-the-badge&logo=youtube&logoColor=red)
+![Jamendo](https://img.shields.io/badge/Jamendo-FF674A?style=for-the-badge&logoColor=white)
+
+</div>
+
+---
+
+<details>
+<summary><strong>🚀　RUN SONORA ON YOUR MACHINE</strong></summary>
+
+<br>
+
+### Requirements
+
+- Node.js 22.12+
+- npm
+- Clerk account
+- Jamendo Client ID
+- YouTube Data API v3 key
+
+### Clone the repository
 
 ```bash
 git clone https://github.com/oishipaul45-engineer/sonora.git
@@ -130,45 +277,37 @@ cd sonora
 npm ci
 ```
 
-### 02 — Configure the environment
+### Environment configuration
 
-Create `.env.local` in the project root.
+Create a `.env.local` file in the project root.
 
-Fill in your [Clerk](https://dashboard.clerk.com/), [Jamendo](https://devportal.jamendo.com/) and [YouTube](https://console.cloud.google.com/) values.
-
-```dotenv
+```env
 VITE_CLERK_PUBLISHABLE_KEY=
 VITE_JAMENDO_CLIENT_ID=
 VITE_YOUTUBE_API_KEY=
 ```
 
-The app needs the Clerk publishable key to start.
+Restrict browser API keys to approved websites and APIs.
+Keep private credentials out of client-side environment variables.
 
-Enable YouTube Data API v3 and restrict the browser key to that API and your allowed website origins.
-
-Keep secrets out of `VITE_` variables and Git.
-
-### 03 — Press play
+### Start the application
 
 ```bash
 npm run dev
 ```
 
-Open the URL Vite prints, usually [localhost:5173](http://localhost:5173).
+Open the local address displayed by Vite.
 
-<details>
-<summary><strong>Optional · Start the Express API</strong></summary>
-
-In a second terminal, open the project root and run
+### Optional backend
 
 ```bash
 cd backend
 npm install
 ```
 
-Create `backend/.env` with a PostgreSQL connection string and keys from the same Clerk application.
+Create `backend/.env`.
 
-```dotenv
+```env
 DATABASE_URL=
 CLERK_PUBLISHABLE_KEY=
 CLERK_SECRET_KEY=
@@ -176,42 +315,68 @@ FRONTEND_URL=http://localhost:5173
 PORT=4000
 ```
 
-Run the backend server.
-
 ```bash
 npm run dev
 ```
-
-The server checks the database before it starts listening.
-
-| Endpoint | Purpose |
-| --- | --- |
-| `GET /api/health` | Check the server |
-| `GET /api/database-test` | Test the PostgreSQL connection |
-| `GET /api/me` | Get the signed-in user's ID with a valid Clerk session |
 
 </details>
 
 ---
 
-### Next pressing
+<details>
+<summary><strong>🔮　WHAT'S NEXT FOR SONORA?</strong></summary>
 
-- [ ] Sync playlists across devices with an opt-in account library.
-- [ ] Let listeners share a mixtape with a single link.
-- [ ] Restore the queue after a refresh.
+<br>
+
+### The wishlist
+
+- [ ] Collaborative playlists
+- [ ] Cross-device library synchronisation
+- [ ] Personal listening analytics
+- [ ] Synchronised lyrics
+- [ ] Custom playlist covers
+- [ ] A year-end listening recap
+- [ ] Shareable music cards
+
+</details>
+
+---
+
+<details>
+<summary>🤫　Definitely don't click this.</summary>
+
+<div align="center">
+
+### You found the hidden track.
+
+Congratulations.
+
+You have officially spent more time exploring this README
+than most people spend reading documentation.
+
+Your reward?
+
+🎧 **One guilt-free music break.**
+
+[TAKE ME TO SONORA](https://sonora-two-psi.vercel.app/)
+
+</div>
+
+</details>
 
 ---
 
 <div align="center">
 
-### 🎧 Every mood has a soundtrack.
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=2800&pause=1300&color=DFFF43&background=2745E7&center=true&vCenter=true&width=900&height=70&lines=Still+here%3F;The+next+song+is+yours.;See+you+at+the+next+chorus." width="100%"/>
 
-**Designed and built by [Oishi Paul](https://github.com/oishipaul45-engineer)**
+<br><br>
 
-[LinkedIn](https://www.linkedin.com/in/oishi-paul-328a37399/)　 ·　 [GitHub](https://github.com/oishipaul45-engineer)
+**DESIGNED & DEVELOPED BY OISHI PAUL**
 
-**[↻ Play it again](https://sonora-two-psi.vercel.app/)**　 ·　 [Back to the sleeve ↑](#sonora)
+[![GitHub](https://img.shields.io/badge/GITHUB-171A19?style=for-the-badge&logo=github&logoColor=white)](https://github.com/oishipaul45-engineer)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-2745E7?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oishi-paul-328a37399/)
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=18&duration=3000&pause=1500&color=161719&background=E4FF39&center=true&vCenter=true&width=850&height=50&lines=END+OF+SIDE+B.;FLIP+THE+RECORD.;PRESS+PLAY+AGAIN." width="100%" alt="End of Side B. Flip the record. Press play again." />
+**Made in Kolkata, India, with headphones on.**
 
 </div>
